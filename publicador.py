@@ -27,7 +27,7 @@ for archivo_suelto in archivos_blog:
         shutil.move(ruta_erronea, ruta_correcta)
         print(f"Blidanje: Movido archivo mal ubicado {archivo_suelto} a la carpeta de programados.")
 
-archivos = os.listdir(PROGRAMADOS_DIR)
+archivos = sorted(os.listdir(PROGRAMADOS_DIR))
 if not archivos:
     print("No hay artículos para publicar en la carpeta de programados.")
     exit()
