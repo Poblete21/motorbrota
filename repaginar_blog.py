@@ -4,7 +4,7 @@ import math
 import json
 
 def main():
-    blog_dir = r"c:\Users\anton\Desktop\MKT\Brota Marketing\public\blog"
+    blog_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "public", "blog")
     # Find all index files
     files = [f for f in os.listdir(blog_dir) if f.startswith("index") and f.endswith(".html")]
     

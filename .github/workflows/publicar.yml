@@ -2,8 +2,10 @@ name: Publicador Automático Brota Marketing
 
 on:
   schedule:
-    # Se ejecuta a las 09:00 (hora de España) los martes y jueves
+    # Se ejecuta a las 08:00/09:00 (hora de España) los martes y jueves
     - cron: '0 7 * * 2,4'
+    # Publicación especial el día de Año Nuevo (1 de enero)
+    - cron: '0 7 1 1 *'
   workflow_dispatch: # Esto nos añade un botón en GitHub por si un día quieres forzar la publicación manualmente
 
 jobs:
